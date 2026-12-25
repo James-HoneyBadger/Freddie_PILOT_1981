@@ -2,7 +2,7 @@
 
 FREDDIE PILOT editor and interpreter: Copyright (c) 1981 James (Freddie) Temple.
 Restoration and amendments: Copyright (c) 2026 James Temple.
-Maintained by Honey Badger Universe LLC.
+Maintained by James Temple as a personal historical computing project.
 
 The recovered hexadecimal listing, derived disassembly, restored machine code,
 repair/build tools, and emulator integration are distributed under GPL-3.0-only,

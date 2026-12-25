@@ -99,6 +99,6 @@ make demo
 
 The original source is from the [HB PILOT historical archive](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT/tree/b5ef0f704cc5438660aa27c5a64c79032366040d/freddie), including the V4.2 overlay at commit `11164de`. The 4K reconstruction adds packed repair relocation, native guards, and small monitor I/O adapters. See [NOTICE.md](NOTICE.md) for GPLv3, CC BY 4.0, and third-party notices.
 
-[Download the 2026 restoration release](https://github.com/HoneyBadgerUniverseLLC/Freddie_PILOT_1981/releases/tag/v1.0.0).
+[Download the 2026 restoration release](https://github.com/James-HoneyBadger/Freddie_PILOT_1981/releases/tag/v1.0.0).
 
 Maintained by James Temple as a personal historical computing project.
