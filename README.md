@@ -101,4 +101,4 @@ The original source is from the [HB PILOT historical archive](https://github.com
 
 [Download the 2026 restoration release](https://github.com/HoneyBadgerUniverseLLC/Freddie_PILOT_1981/releases/tag/v1.0.0).
 
-Maintained by Honey Badger Universe LLC.
+Maintained by James Temple as a personal historical computing project.
