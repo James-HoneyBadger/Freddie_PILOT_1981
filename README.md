@@ -1,5 +1,9 @@
 # FREDDIE PILOT 1981
 
+<!-- hbu-portfolio-badges -->
+[![Release](https://img.shields.io/github/v/release/James-HoneyBadger/Freddie_PILOT_1981?include_prereleases)](https://github.com/James-HoneyBadger/Freddie_PILOT_1981/releases) [![License](https://img.shields.io/github/license/James-HoneyBadger/Freddie_PILOT_1981)](https://github.com/James-HoneyBadger/Freddie_PILOT_1981/blob/main/LICENSE)
+<!-- /hbu-portfolio-badges -->
+
 [Project Wiki](https://github.com/James-HoneyBadger/Freddie_PILOT_1981/wiki)
 
 Recovered 6502 editor V3.0 (July 27, 1981) and interpreter V4.0 (August 22, 1981), written by James (Freddie) Temple. This separate December 2026 build restores the notebook machine code and repacks the later reviewed V4.2 repairs into a 4 KiB KIM-1 memory map. It retains the original line-at-a-time editor.
